@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Nunito', sans-serif !important;
+}
+
+.stApp {
+    background-color: #f4f7f5 !important;
+    color: #1e293b !important;
+}
+
+section[data-testid="stSidebar"] {
+    width: 310px !important;
+    min-width: 310px !important;
+    max-width: 310px !important;
+    background-color: #edf5ee !important;
+    border-right: 1px solid #d5e5d7 !important;
+}
+
+section[data-testid="stSidebar"] > div:last-child,
+div[data-testid="stSidebarResizeHandle"],
+button[data-testid="stSidebarCollapseButton"],
+div[data-testid="collapsedControl"] {
+    display: none !important;
+    pointer-events: none !important;
+}
+
+.sidebar-brand {
+    text-align: center;
+    padding: 10px 0 18px 0;
+    border-bottom: 1px solid #d5e5d7;
+    margin-bottom: 18px;
+}
+
+.brand-title {
+    font-size: 1.45rem;
+    font-weight: 800;
+    color: #1b5e20;
+    letter-spacing: 0.06em;
+    margin-top: 2px;
+}
+
+.brand-sub {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #4b6352;
+    margin-top: 2px;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] {
+    gap: 10px;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label {
+    background-color: #ffffff !important;
+    border: 1px solid #d5e5d7 !important;
+    border-radius: 999px !important;
+    padding: 10px 18px !important;
+    transition: all 0.2s ease !important;
+    box-shadow: 0 2px 6px rgba(27, 94, 32, 0.04) !important;
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label:hover {
+    background-color: #f7fbf7 !important;
+    border-color: #2e7d32 !important;
+    transform: translateY(-1px);
+}
+
+section[data-testid="stSidebar"] div[role="radiogroup"] label p {
+    font-weight: 700 !important;
+    color: #1e293b !important;
+    font-size: 0.95rem !important;
+}
+
+div[data-testid="stMetric"] {
+    background-color: #ffffff !important;
+    border: 1px solid #e2ece4 !important;
+    border-radius: 20px !important;
+    padding: 20px 24px !important;
+    box-shadow: 0 4px 14px rgba(27, 94, 32, 0.05) !important;
+}
+
+div[data-testid="stMetricLabel"] p {
+    font-size: 0.95rem !important;
+    font-weight: 700 !important;
+    color: #526658 !important;
+}
+
+div[data-testid="stMetricValue"] {
+    font-size: 2.3rem !important;
+    font-weight: 800 !important;
+    color: #1b5e20 !important;
+}
+
+div[data-baseweb="input"] > div,
+div[data-baseweb="select"] > div {
+    background-color: #ffffff !important;
+    border-radius: 14px !important;
+    border-color: #d5e5d7 !important;
+}
+
+button[kind="secondary"],
+button[kind="primary"],
+a[kind="secondary"],
+div[data-testid="stPopover"] > button {
+    border-radius: 14px !important;
+    font-weight: 700 !important;
+    border: 1px solid #d5e5d7 !important;
+    background-color: #ffffff !important;
+    color: #1b5e20 !important;
+    transition: all 0.2s ease !important;
+}
+
+button[kind="secondary"]:hover,
+a[kind="secondary"]:hover,
+div[data-testid="stPopover"] > button:hover {
+    border-color: #1b5e20 !important;
+    background-color: #edf5ee !important;
+    color: #1b5e20 !important;
+}
+
+div[data-testid="stDataFrame"] {
+    background-color: #ffffff !important;
+    border-radius: 18px !important;
+    border: 1px solid #e2ece4 !important;
+    overflow: hidden !important;
+    box-shadow: 0 4px 14px rgba(27, 94, 32, 0.04) !important;
+}
+
+h1, h2, h3 {
+    color: #1b5e20 !important;
+    font-weight: 800 !important;
+}
+
+hr {
+    border-color: #dce7de !important;
+}
